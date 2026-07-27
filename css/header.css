@@ -35,3 +35,26 @@
 .post-contacts:focus {
   color: #404bbf;
 }
+
+.post {
+  display: flex;
+  width: 1158px;
+  margin: 0;
+  border-bottom: 1px solid #e7e9fc;
+  padding: 24px 15px;
+}
+
+.nav_cont {
+  display: flex;
+  margin: 0;
+  margin-left: 74px;
+  width: 253px;
+  gap: 40px;
+}
+
+.address_cont {
+  display: flex;
+  margin: 0;
+  margin-left: 340px;
+  gap: 40px;
+}

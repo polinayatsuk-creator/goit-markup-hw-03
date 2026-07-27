@@ -17,3 +17,38 @@
 .gamma-text {
   text-align: left;
 }
+
+.gamma-list {
+  display: flex;
+  padding: 24px 15px 0 15px;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.gamma-item {
+  margin-top: 48px;
+  width: 360px;
+  display: block;
+  border-bottom: 1px solid #e7e9fc;
+}
+
+.gamma-item img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.gamma-list .gamma-name {
+  padding-left: 16px;
+  padding-right: auto;
+  padding-top: 32px;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
+}
+
+.gamma-list .gamma-text {
+  padding-left: 16px;
+  padding-right: auto;
+  padding-bottom: 32px;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
+}

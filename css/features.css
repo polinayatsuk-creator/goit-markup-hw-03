@@ -4,3 +4,13 @@
   font-weight: 500;
   line-height: 1.2;
 }
+
+.zeta-list {
+  display: flex;
+  padding: 0 15px;
+  gap: 24px;
+}
+
+.zeta-item {
+  width: 264;
+}

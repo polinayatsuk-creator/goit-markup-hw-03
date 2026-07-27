@@ -24,3 +24,16 @@
 .meta-text {
   color: #f4f4fd;
 }
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  width: 1158px;
+  padding: 100px 141px;
+  align-items: flex-start;
+}
+
+.footer-container .meta-text {
+  width: 264px;
+  margin-top: 16px;
+}
