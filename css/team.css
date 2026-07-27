@@ -1,0 +1,27 @@
+.delta {
+  background-color: #f4f4fd;
+}
+
+.delta-list {
+  background-color: #ffffff;
+}
+
+.delta-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.1;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.delta-name {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.delta-text {
+  text-align: center;
+}
