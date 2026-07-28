@@ -8,7 +8,8 @@
   line-height: 1.1;
   text-align: center;
   color: #2e2f42;
-  padding-bottom: 72px;
+
+  margin-bottom: 72px;
 }
 
 .delta-name {
@@ -18,7 +19,8 @@
   line-height: 1.2;
   text-align: center;
   color: #2e2f42;
-  padding-bottom: 8px;
+
+  margin-bottom: 8px;
 }
 
 .delta-text {

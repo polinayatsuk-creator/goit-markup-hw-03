@@ -31,8 +31,8 @@
   padding-top: 16px;
 }
 
-.meta > .container {
-  display: flexbox;
+.meta {
+  display: flex;
   padding-top: 100px;
   padding-bottom: 100px;
 }
