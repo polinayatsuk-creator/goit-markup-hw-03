@@ -8,23 +8,26 @@
   line-height: 1.1;
   text-align: center;
   color: #2e2f42;
+  padding-bottom: 72px;
 }
 
 .delta-name {
+  display: block;
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
   text-align: center;
   color: #2e2f42;
+  padding-bottom: 8px;
 }
 
 .delta-text {
+  display: block;
   text-align: center;
 }
 
 .delta-list {
   display: flex;
-  padding: 74px 15px 0 15px;
   gap: 24px;
 }
 
@@ -41,10 +44,6 @@
   object-fit: cover;
 }
 
-.delta-list .delta-name {
-  padding-top: 32px;
-}
-
-.delta-list .delta-text {
-  padding-bottom: 32px;
+.delta-text-box {
+  padding: 32px 16px;
 }

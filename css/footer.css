@@ -10,6 +10,8 @@
   line-height: 1.3;
   color: #f4f4fd;
   letter-spacing: 0.03em;
+
+  display: block;
 }
 
 .meta-accent {
@@ -23,17 +25,14 @@
 
 .meta-text {
   color: #f4f4fd;
+
+  display: block;
+  max-width: 264px;
+  padding-top: 16px;
 }
 
-.footer-container {
-  display: flex;
-  flex-direction: column;
-  width: 1158px;
-  padding: 100px 141px;
-  align-items: flex-start;
-}
-
-.footer-container .meta-text {
-  width: 264px;
-  margin-top: 16px;
+.meta > .container {
+  display: flexbox;
+  padding-top: 100px;
+  padding-bottom: 100px;
 }

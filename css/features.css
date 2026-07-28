@@ -1,3 +1,13 @@
+.zeta-list {
+  display: flex;
+  padding: 0;
+  gap: 24px;
+}
+
+.zeta-item {
+  width: 264px;
+}
+
 .zeta-title {
   color: #2e2f42;
   font-size: 20px;
@@ -5,12 +15,6 @@
   line-height: 1.2;
 }
 
-.zeta-list {
-  display: flex;
-  padding: 0 15px;
-  gap: 24px;
-}
-
-.zeta-item {
-  width: 264;
+.zeta-text {
+  padding-top: 8px;
 }

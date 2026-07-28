@@ -20,6 +20,8 @@
 .post-navigation {
   font-weight: 500;
   color: #2e2f42;
+
+  display: block;
 }
 
 .post-navigation:hover,
@@ -29,6 +31,8 @@
 
 .post-contacts {
   font-style: normal;
+
+  display: block;
 }
 
 .post-contacts:hover,
@@ -37,24 +41,26 @@
 }
 
 .post {
-  display: flex;
-  width: 1158px;
-  margin: 0;
   border-bottom: 1px solid #e7e9fc;
-  padding: 24px 15px;
+}
+
+.post > .container {
+  display: flex;
+  padding-top: 24px;
+  padding-bottom: 24px;
 }
 
 .nav_cont {
   display: flex;
-  margin: 0;
-  margin-left: 74px;
-  width: 253px;
+  margin-left: 76px;
   gap: 40px;
+}
+
+.address {
+  margin-left: auto;
 }
 
 .address_cont {
   display: flex;
-  margin: 0;
-  margin-left: 340px;
   gap: 40px;
 }

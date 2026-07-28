@@ -4,6 +4,8 @@
   font-weight: 700;
   font-size: 36px;
   line-height: 1.11;
+
+  padding-bottom: 72px;
 }
 
 .gamma-name {
@@ -12,24 +14,26 @@
   font-size: 20px;
   line-height: 1.2;
   text-align: left;
+
+  display: block;
+  padding-bottom: 8px;
 }
 
 .gamma-text {
   text-align: left;
+
+  display: block;
 }
 
 .gamma-list {
   display: flex;
-  padding: 24px 15px 0 15px;
   gap: 24px;
   flex-wrap: wrap;
 }
 
 .gamma-item {
-  margin-top: 48px;
-  width: 360px;
   display: block;
-  border-bottom: 1px solid #e7e9fc;
+  width: 360px;
 }
 
 .gamma-item img {
@@ -37,18 +41,12 @@
   object-fit: cover;
 }
 
-.gamma-list .gamma-name {
-  padding-left: 16px;
-  padding-right: auto;
+.gamma-text-box {
+  display: flexbox;
+  border-bottom: 1px solid #e7e9fc;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
   padding-top: 32px;
-  border-left: 1px solid #e7e9fc;
-  border-right: 1px solid #e7e9fc;
-}
-
-.gamma-list .gamma-text {
-  padding-left: 16px;
-  padding-right: auto;
   padding-bottom: 32px;
-  border-left: 1px solid #e7e9fc;
-  border-right: 1px solid #e7e9fc;
+  padding-left: 16px;
 }
