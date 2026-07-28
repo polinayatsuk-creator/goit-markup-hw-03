@@ -5,7 +5,7 @@
   font-size: 36px;
   line-height: 1.11;
 
-  margin-bottom: 48px;
+  margin-bottom: 72px;
 }
 
 .gamma-name {
@@ -28,13 +28,13 @@
 .gamma-list {
   display: flex;
   gap: 24px;
+  row-gap: 48px;
   flex-wrap: wrap;
 }
 
 .gamma-item {
   display: block;
   width: 360px;
-  margin-top: 24px;
 }
 
 .gamma-item img {
@@ -44,6 +44,7 @@
 
 .gamma-text-box {
   display: flex;
+  flex-direction: column;
   border-bottom: 1px solid #e7e9fc;
   border-left: 1px solid #e7e9fc;
   border-right: 1px solid #e7e9fc;
